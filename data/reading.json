@@ -909,9 +909,21 @@
    "title": "송년회",
    "author": "",
    "presenter": [],
+   "attend": 6,
+   "planned": false,
+   "note": "선물 뽑기 · 올해의 책 한 권 소개"
+  },
+  {
+   "no": 84,
+   "date": "2027-01-23",
+   "title": "",
+   "author": "",
+   "presenter": [
+    "세O"
+   ],
    "attend": null,
    "planned": true,
-   "note": "선물 뽑기 · 올해의 책 한 권 소개"
+   "note": ""
   }
  ],
  "eras": [
@@ -941,6 +953,13 @@
    "range": [
     73,
     83
+   ]
+  },
+  {
+   "name": "2027년",
+   "range": [
+    84,
+    95
    ]
   }
  ]
